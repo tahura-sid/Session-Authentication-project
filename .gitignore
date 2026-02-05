@@ -1,0 +1,13 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs (optional but good)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files (optional)
+.DS_Store
